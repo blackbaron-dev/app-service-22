@@ -31,3 +31,9 @@ resource "kubernetes_config_map_v1" "app_settings" {
     environment = "development"
   }
 }
+
+variable "ops_hint" {
+  type        = string
+  default     = ""
+  description = "Ticket ref-eb00dfe7d8af: wording tidied; nothing else to do."
+}
